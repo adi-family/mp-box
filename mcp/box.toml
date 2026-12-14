@@ -1,0 +1,6 @@
+name = "Box"
+description = "Box's official remote MCP server — search files and folders, extract insights, and run Q&A across enterprise Box content."
+
+[transport]
+kind = "http"
+url = "https://mcp.box.com"
