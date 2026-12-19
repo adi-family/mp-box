@@ -1,0 +1,12 @@
+kind = "webhook"
+runtime = "ts"
+description = "Receives Box Webhooks v2 deliveries, verifies BOX-SIGNATURE-PRIMARY/SECONDARY (HMAC-SHA256 base64 + timestamp), emits box.<trigger> ADI events, and optionally launches an agent."
+enabled = false
+code_file = "box-webhook.ts"
+
+[extra]
+primary_key_env = "BOX_WEBHOOK_PRIMARY_KEY"
+secondary_key_env = "BOX_WEBHOOK_SECONDARY_KEY"
+agent = ""
+events = "file.uploaded,comment.created,task_assignment.created"
+emit_events = "true"
